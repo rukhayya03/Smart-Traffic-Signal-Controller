@@ -1,0 +1,9 @@
+Requirements
+
+->Java Development Kit (JDK) 8 or higher – Needed to compile and run the program.
+
+->IDE or Text Editor – Examples: Eclipse, IntelliJ IDEA, VS Code, or any editor with Java support.
+
+->Command-Line Terminal – Optional, for compiling and running via javac and java.
+
+->Basic Java Knowledge – Understanding of console input/output and classes.
